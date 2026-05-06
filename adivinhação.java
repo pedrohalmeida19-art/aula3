@@ -9,21 +9,25 @@ public class adivinhação {
 		Scanner ler = new Scanner(System.in);
 		Random ale = new Random();
 				
-				int numAle, numDig;
-		System.out.println("Informe um numero de 1 a 10...");
+		int numAle, numDig; 
+		int tentativas = 0;
+		
+		
+		System.out.println("Informe um numero de 1 a 100...");
 		numDig = ler.nextInt();
-		ler.close();
 		
-		numAle = ale.nextInt(10) + 1;
+		numAle = ale.nextInt(99) + 1;
 		
-		
-		if (numAle == numDig) {
-			System.out.println("parabéns voce acertou !!!");
-		} else {
-			System.out.println("infelizmente voce errou o numero era:" +numAle);
+		while (numDig != numAle) {
+			tentativas++;
+			System.out.println("voce errou !!! tente novamente!!!");
+			System.out.println(tentativas + " Tentativas");
+			numDig = ler.nextInt();
 		}
+			
+	
 		
-		
+		ler.close();
 	}
 
 }

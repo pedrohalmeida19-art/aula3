@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class mesesestações{
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        Scanner ler = new Scanner(System.in);
 
         String nome;
         int mes;
@@ -14,11 +14,11 @@ public class mesesestações{
 
        
         System.out.print("Digite seu nome: ");
-        nome = scanner.nextLine();
+        nome = ler.nextLine();
 
       
         System.out.print("Digite o número do mês (1 a 12): ");
-        mes = scanner.nextInt();
+        mes = ler.nextInt();
 
       
         switch (mes) {
